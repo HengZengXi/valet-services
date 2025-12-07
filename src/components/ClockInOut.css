@@ -1,0 +1,316 @@
+.clock-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.clock-card {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clock-ready,
+.clock-active {
+  text-align: center;
+  padding: 32px;
+  width: 100%;
+}
+
+.clock-icon {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  margin: 0 auto 24px;
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
+}
+
+.clock-icon-active {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  margin: 0 auto 24px;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
+  position: relative;
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
+  }
+  50% {
+    box-shadow: 0 8px 32px rgba(16, 185, 129, 0.6);
+  }
+}
+
+.pulse-indicator {
+  position: absolute;
+  top: -50px;
+  right: 40%;
+  width: 16px;
+  height: 16px;
+  background: #10b981;
+  border-radius: 50%;
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.5;
+  }
+}
+
+.clock-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.clock-heading-active {
+  font-size: 32px;
+  font-weight: 700;
+  color: #4ade80;
+  margin-bottom: 8px;
+}
+
+.clock-subheading {
+  color: #94a3b8;
+  margin-bottom: 32px;
+  font-size: 16px;
+}
+
+.today-shift {
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+}
+
+.today-shift-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.today-shift-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.timer-display {
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 32px;
+  max-width: 450px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+}
+
+.timer-label {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.timer-value {
+  font-size: 56px;
+  font-weight: 700;
+  color: white;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 24px;
+}
+
+.timer-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.timer-info-label {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.timer-info-value {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.clock-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sidebar-stat {
+  padding: 24px;
+}
+
+.sidebar-stat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sidebar-stat-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.sidebar-icon {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 20px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.sidebar-icon-purple {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.sidebar-icon-green {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.sidebar-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.sidebar-trend {
+  font-size: 14px;
+  color: #4ade80;
+}
+
+.sidebar-subtitle {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.record-item {
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.record-location {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.record-date {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.record-right {
+  text-align: right;
+}
+
+.record-duration {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.record-times {
+  font-size: 12px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.record-time {
+  font-weight: 600;
+}
+
+.record-arrow {
+  color: #64748b;
+}
+
+@media (max-width: 1024px) {
+  .clock-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .clock-sidebar {
+    grid-template-columns: repeat(3, 1fr);
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 768px) {
+  .clock-sidebar {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+  }
+  
+  .timer-value {
+    font-size: 40px;
+  }
+  
+  .clock-heading,
+  .clock-heading-active {
+    font-size: 24px;
+  }
+  
+  .record-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .record-right {
+    text-align: left;
+  }
+}
